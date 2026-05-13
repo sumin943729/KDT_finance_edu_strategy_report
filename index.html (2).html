@@ -1,0 +1,2463 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>단기심화 재직자 금융 과정 개설 가능성 분석 및 모집 전략안</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --bg-surface: #111111;
+    --bg-card: #171717;
+    --bg-card-hover: #222222;
+    --border: rgba(255,255,255,0.08);
+    --border-accent: rgba(255,255,255,0.15);
+    --text-primary: #f3f3f3;
+    --text-secondary: #d2d2d2;
+    --text-muted: #b8b8b8;
+    --silver: #dddddd;
+    --silver-bright: #f5f5f5;
+    --accent-gold: #d4a843;
+    --accent-gold-dim: rgba(212,168,67,0.15);
+    --accent-blue: #4a9eff;
+    --accent-blue-dim: rgba(74,158,255,0.12);
+    --accent-green: #4caf7d;
+    --accent-green-dim: rgba(76,175,125,0.12);
+    --accent-red: #e05252;
+    --accent-red-dim: rgba(224,82,82,0.1);
+    --accent-purple: #9b7fe8;
+    --accent-purple-dim: rgba(155,127,232,0.12);
+    --radius: 8px;
+    --radius-lg: 12px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  /* NAV */
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(10,10,10,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 56px;
+  }
+  .nav-logo {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--silver);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .nav-meta {
+    font-size: 11px;
+    color: var(--text-muted);
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* LAYOUT */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 48px 80px;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 72px 0 56px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 64px;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--accent-gold-dim);
+    border: 1px solid rgba(212,168,67,0.25);
+    color: var(--accent-gold);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 4px;
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--silver-bright);
+    line-height: 1.3;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+  }
+
+  .hero-title-card {
+    position: relative;
+    display: inline-block;
+    max-width: 820px;
+    padding: 24px 28px 22px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(214,180,95,0.26);
+    border-left: 4px solid var(--accent-gold);
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(214,180,95,0.10), rgba(127,183,255,0.055));
+    box-shadow: 0 20px 58px rgba(0,0,0,0.24);
+  }
+  .hero-title-card h1 { margin-bottom: 10px; }
+  .hero-title-label {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 12px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(226,232,240,0.12);
+    color: var(--accent-gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .hero-title-caption {
+    color: var(--text-secondary);
+    font-size: 13px;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-sub {
+    font-size: 15px;
+    color: var(--text-secondary);
+    max-width: 640px;
+    line-height: 1.8;
+  }
+  .hero-meta {
+    display: flex;
+    gap: 32px;
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+  .hero-meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .hero-meta-label {
+    font-size: 11px;
+    color: var(--text-muted);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .hero-meta-value {
+    font-size: 13px;
+    color: var(--silver);
+    font-weight: 500;
+  }
+
+  /* SECTION */
+  .section {
+    margin-bottom: 72px;
+  }
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 32px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .section-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--accent-gold);
+    font-weight: 500;
+    letter-spacing: 0.1em;
+  }
+  .section-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--silver-bright);
+    letter-spacing: -0.01em;
+  }
+
+  /* CONCEPT BOX */
+  .concept-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .concept-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    transition: border-color 0.2s;
+  }
+  .concept-card:hover { border-color: var(--border-accent); }
+  .concept-label {
+    font-size: 10px;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .concept-value {
+    font-size: 13px;
+    color: var(--text-primary);
+    line-height: 1.6;
+  }
+  .concept-value.highlight {
+    color: var(--accent-gold);
+    font-weight: 500;
+  }
+
+  /* SUMMARY BOXES */
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+  .summary-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 20px 18px;
+    text-align: center;
+  }
+  .summary-num {
+    font-size: 28px;
+    font-weight: 700;
+    font-family: 'JetBrains Mono', monospace;
+    margin-bottom: 6px;
+  }
+  .summary-num.gold { color: var(--accent-gold); }
+  .summary-num.blue { color: var(--accent-blue); }
+  .summary-num.green { color: var(--accent-green); }
+  .summary-num.purple { color: var(--accent-purple); }
+  .summary-label {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  /* COMPETITOR TABLE */
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    margin-bottom: 24px;
+  }
+
+  .table-wrap tbody td:first-child { white-space: nowrap; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+  }
+  thead {
+    background: var(--bg-card);
+    border-bottom: 1px solid var(--border-accent);
+  }
+  th {
+    padding: 12px 14px;
+    text-align: left;
+    color: var(--silver);
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-primary);
+    vertical-align: top;
+    line-height: 1.6;
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: rgba(255,255,255,0.015); }
+
+  /* TAGS */
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 500;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin: 2px 2px 2px 0;
+    white-space: nowrap;
+    letter-spacing: 0.04em;
+  }
+  .tag-gold { background: var(--accent-gold-dim); color: var(--accent-gold); border: 1px solid rgba(212,168,67,0.2); }
+  .tag-blue { background: var(--accent-blue-dim); color: var(--accent-blue); border: 1px solid rgba(74,158,255,0.2); }
+  .tag-green { background: var(--accent-green-dim); color: var(--accent-green); border: 1px solid rgba(76,175,125,0.2); }
+  .tag-red { background: var(--accent-red-dim); color: var(--accent-red); border: 1px solid rgba(224,82,82,0.2); }
+  .tag-purple { background: var(--accent-purple-dim); color: var(--accent-purple); border: 1px solid rgba(155,127,232,0.2); }
+  .tag-gray { background: rgba(255,255,255,0.05); color: var(--text-secondary); border: 1px solid var(--border); }
+
+  /* COMPETITOR CARDS */
+  .competitor-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  .competitor-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 22px;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .competitor-card:hover {
+    border-color: var(--border-accent);
+    background: var(--bg-card-hover);
+  }
+  .comp-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  .comp-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--silver-bright);
+    margin-bottom: 3px;
+  }
+  .comp-course {
+    font-size: 11px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+  .comp-status {
+    font-size: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    padding: 3px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    margin-left: 8px;
+  }
+  .status-active { background: var(--accent-green-dim); color: var(--accent-green); border: 1px solid rgba(76,175,125,0.25); }
+  .status-ended { background: rgba(255,255,255,0.04); color: var(--text-muted); border: 1px solid var(--border); }
+  .status-confirm { background: var(--accent-gold-dim); color: var(--accent-gold); border: 1px solid rgba(212,168,67,0.2); }
+
+  .comp-row {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 8px;
+    font-size: 12px;
+  }
+  .comp-key {
+    color: var(--text-muted);
+    min-width: 60px;
+    flex-shrink: 0;
+  }
+  .comp-val { color: var(--text-primary); }
+
+  .comp-divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 14px 0;
+  }
+
+  .comp-link {
+    font-size: 11px;
+    color: var(--accent-blue);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .comp-link:hover { text-decoration: underline; }
+
+  /* INSIGHT BOXES */
+  .insight-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  .insight-box {
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    padding: 22px;
+    border-left: 3px solid transparent;
+  }
+  .insight-box.gold { border-left-color: var(--accent-gold); }
+  .insight-box.blue { border-left-color: var(--accent-blue); }
+  .insight-box.green { border-left-color: var(--accent-green); }
+  .insight-box.red { border-left-color: var(--accent-red); }
+  .insight-box.purple { border-left-color: var(--accent-purple); }
+
+  .insight-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--silver);
+    margin-bottom: 10px;
+  }
+  .insight-body {
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+  }
+  .insight-body ul {
+    padding-left: 18px;
+    margin: 0;
+  }
+  .insight-body li {
+    margin-bottom: 5px;
+    padding-left: 0;
+    position: static;
+  }
+  .insight-body li::before {
+    content: none;
+  }
+
+  /* Q&A BOXES */
+  .qa-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .qa-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+  }
+  .qa-q {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--accent-gold);
+    margin-bottom: 8px;
+  }
+  .qa-a {
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+  }
+
+  /* STRATEGY CARDS */
+  .strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 32px;
+  }
+  .strategy-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+  }
+  .strategy-icon {
+    font-size: 22px;
+    margin-bottom: 12px;
+  }
+  .strategy-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--silver);
+    margin-bottom: 8px;
+  }
+  .strategy-desc {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  /* FUNNEL */
+  .funnel-steps {
+    display: flex;
+    gap: 0;
+    margin-bottom: 32px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+  .funnel-step {
+    flex: 1;
+    min-width: 140px;
+    background: var(--bg-card);
+    padding: 18px 14px;
+    position: relative;
+    border: 1px solid var(--border);
+    border-right: none;
+  }
+  .funnel-step:first-child { border-radius: var(--radius) 0 0 var(--radius); }
+  .funnel-step:last-child { border-right: 1px solid var(--border); border-radius: 0 var(--radius) var(--radius) 0; }
+  .funnel-step-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--accent-gold);
+    margin-bottom: 8px;
+    opacity: 0.6;
+  }
+  .funnel-step-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--silver);
+    margin-bottom: 8px;
+  }
+  .funnel-step-desc {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* COPY TABLE */
+  .copy-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+  }
+  .copy-table thead {
+    background: var(--bg-card);
+  }
+  .copy-table th {
+    padding: 10px 14px;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    color: var(--silver);
+  }
+  .copy-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    line-height: 1.65;
+  }
+  .copy-table tr:last-child td { border-bottom: none; }
+  .copy-main { color: var(--accent-gold); font-weight: 600; font-size: 13px; }
+  .copy-sub { color: var(--text-secondary); font-size: 12px; }
+
+  /* WEBINAR CARDS */
+  .webinar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .webinar-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 18px;
+  }
+  .webinar-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--accent-gold);
+    margin-bottom: 10px;
+  }
+  .webinar-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--silver);
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
+  .webinar-meta {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* CURRICULUM */
+  .curriculum-row {
+    display: grid;
+    grid-template-columns: 80px 1fr 1fr 1fr 140px;
+    gap: 12px;
+    padding: 14px 16px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 8px;
+    font-size: 12.5px;
+    align-items: start;
+    transition: border-color 0.2s;
+  }
+  .curriculum-row:hover { border-color: var(--border-accent); }
+  .curriculum-week {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--accent-gold);
+    font-weight: 500;
+    padding-top: 2px;
+  }
+  .curriculum-topic {
+    font-weight: 600;
+    color: var(--silver);
+    line-height: 1.5;
+  }
+  .curriculum-content {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    font-size: 12px;
+  }
+  .curriculum-output {
+    color: var(--accent-green);
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  /* RISK TABLE */
+  .risk-row td:nth-child(2) { color: var(--text-secondary); }
+  .risk-high { color: var(--accent-red); font-weight: 500; }
+  .risk-mid { color: var(--accent-gold); font-weight: 500; }
+  .risk-low { color: var(--accent-green); font-weight: 500; }
+
+  /* CHANNEL GRID */
+  .channel-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .channel-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+  }
+  .channel-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--silver);
+    margin-bottom: 8px;
+  }
+  .channel-desc {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.65;
+  }
+
+  /* POSITIONING BOX */
+  .position-compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  .pos-card {
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+  }
+  .pos-card.avoid { border: 1px solid rgba(224,82,82,0.2); }
+  .pos-card.take { border: 1px solid rgba(76,175,125,0.25); }
+  .pos-card.neutral { border: 1px solid var(--border); }
+  .pos-header {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  .pos-header.red-h { color: var(--accent-red); }
+  .pos-header.green-h { color: var(--accent-green); }
+  .pos-header.gray-h { color: var(--text-muted); }
+  .pos-item {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+    padding-left: 12px;
+    position: relative;
+    line-height: 1.6;
+  }
+  .pos-item::before {
+    position: absolute;
+    left: 0;
+    font-size: 9px;
+    top: 4px;
+  }
+  .pos-card.avoid .pos-item::before { content: '✕'; color: var(--accent-red); }
+  .pos-card.take .pos-item::before { content: '✓'; color: var(--accent-green); }
+  .pos-card.neutral .pos-item::before { content: '→'; color: var(--text-muted); }
+
+  /* HYPOTHESIS TABLE */
+  .hypothesis-eval {
+    display: inline-flex;
+    align-items: center;
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .eval-yes { background: var(--accent-green-dim); color: var(--accent-green); border: 1px solid rgba(76,175,125,0.2); }
+  .eval-partial { background: var(--accent-gold-dim); color: var(--accent-gold); border: 1px solid rgba(212,168,67,0.2); }
+  .eval-tbd { background: var(--accent-blue-dim); color: var(--accent-blue); border: 1px solid rgba(74,158,255,0.2); }
+  .eval-weak { background: rgba(255,255,255,0.04); color: var(--text-muted); border: 1px solid var(--border); }
+
+  /* FINAL SUMMARY */
+  .final-box {
+    background: linear-gradient(135deg, rgba(212,168,67,0.06) 0%, rgba(10,10,10,0) 60%);
+    border: 1px solid rgba(212,168,67,0.2);
+    border-radius: var(--radius-lg);
+    padding: 32px;
+    margin-bottom: 40px;
+  }
+  .final-box-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--accent-gold);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .final-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .final-item {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .final-item-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--accent-gold);
+    min-width: 20px;
+    padding-top: 2px;
+  }
+  .final-item-text {
+    font-size: 13px;
+    color: var(--text-primary);
+    line-height: 1.7;
+  }
+
+  /* ACTION ITEMS */
+  .action-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .action-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+  }
+  .action-priority {
+    font-size: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    margin-bottom: 8px;
+  }
+  .priority-1 { color: var(--accent-red); }
+  .priority-2 { color: var(--accent-gold); }
+  .priority-3 { color: var(--accent-blue); }
+  .action-title {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--silver);
+    margin-bottom: 6px;
+  }
+  .action-desc {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* DIVIDER */
+  .section-divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 40px 0;
+  }
+
+  /* INFO CALLOUT */
+  .callout {
+    background: var(--accent-blue-dim);
+    border: 1px solid rgba(74,158,255,0.15);
+    border-radius: var(--radius);
+    padding: 14px 18px;
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+  .callout.warn {
+    background: var(--accent-gold-dim);
+    border-color: rgba(212,168,67,0.15);
+  }
+
+  /* FOOTER */
+  .footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: var(--text-muted);
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* TOC */
+  .toc {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 48px;
+  }
+  .toc-title {
+    font-size: 11px;
+    color: var(--text-muted);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace;
+    margin-bottom: 16px;
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px 24px;
+  }
+  .toc-link {
+    font-size: 12px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 0;
+    transition: color 0.15s;
+  }
+  .toc-link:hover { color: var(--silver); }
+  .toc-link-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--accent-gold);
+    min-width: 28px;
+  }
+
+  a { color: var(--accent-blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  strong { color: var(--silver); font-weight: 600; }
+
+
+
+  /* REPORT READABILITY FIXES */
+  .table-wrap th, .table-wrap td { word-break: keep-all; }
+  #s6 table th:first-child, #s6 table td:first-child {
+    white-space: nowrap;
+    min-width: 120px;
+  }
+  .hero-meta { flex-wrap: wrap; }
+  .hero-meta-item { min-width: 180px; }
+  .copy-table td { word-break: keep-all; }
+  .final-item-text, .strategy-desc, .insight-body, .qa-a, .callout { word-break: keep-all; }
+
+  @media (max-width: 768px) {
+    .container { padding: 0 20px 60px; }
+    .nav { padding: 0 20px; }
+    .hero { padding: 40px 0 32px; }
+    .hero h1 { font-size: 24px; }
+    .concept-grid, .summary-grid, .competitor-cards, .insight-grid,
+    .strategy-grid, .webinar-grid, .position-compare, .action-grid,
+    .channel-grid { grid-template-columns: 1fr; }
+    .toc-grid { grid-template-columns: 1fr 1fr; }
+    .curriculum-row { grid-template-columns: 60px 1fr; }
+    .curriculum-content, .curriculum-output { display: none; }
+  }
+
+
+  /* ─────────────────────────────
+     ANALYTIC SIDEBAR DESIGN OVERRIDE
+     ───────────────────────────── */
+  :root {
+    --bg: #0d1117;
+    --bg-surface: #10151d;
+    --bg-card: #171d27;
+    --bg-card-hover: #1f2733;
+    --border: rgba(226,232,240,0.12);
+    --border-accent: rgba(226,232,240,0.24);
+    --text-primary: #f1f5f9;
+    --text-secondary: #d7dde7;
+    --text-muted: #b8c0cc;
+    --silver: #e2e8f0;
+    --silver-bright: #f8fafc;
+    --accent-gold: #d6b45f;
+    --accent-gold-dim: rgba(214,180,95,0.14);
+    --accent-blue: #7fb7ff;
+    --accent-blue-dim: rgba(127,183,255,0.12);
+    --accent-green: #86efac;
+    --accent-green-dim: rgba(134,239,172,0.10);
+    --accent-red: #fca5a5;
+    --accent-red-dim: rgba(252,165,165,0.10);
+    --accent-purple: #c4b5fd;
+    --accent-purple-dim: rgba(196,181,253,0.12);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background:
+      radial-gradient(circle at top left, rgba(127,183,255,0.08), transparent 34rem),
+      radial-gradient(circle at 92% 8%, rgba(214,180,95,0.08), transparent 28rem),
+      linear-gradient(180deg, #0d1117 0%, #0b0f15 100%);
+    color: var(--text-primary);
+  }
+
+  .nav {
+    background: rgba(13,17,23,0.88);
+    border-bottom: 1px solid rgba(226,232,240,0.10);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.22);
+  }
+  .nav-logo { color: var(--silver-bright); }
+  .nav-meta { color: var(--text-muted); }
+
+  .container {
+    max-width: 1340px;
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 34px;
+    align-items: start;
+    padding: 0 42px 86px;
+  }
+
+  .hero {
+    grid-column: 1 / -1;
+    padding: 64px 0 44px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid rgba(226,232,240,0.12);
+    position: relative;
+  }
+  .hero-badge {
+    background: rgba(226,232,240,0.06);
+    color: var(--accent-gold);
+    border-color: rgba(214,180,95,0.35);
+    border-radius: 999px;
+    letter-spacing: 0.08em;
+  }
+  .hero h1 { color: var(--silver-bright); font-size: 38px; }
+
+  .hero-title-card {
+    position: relative;
+    display: inline-block;
+    max-width: 820px;
+    padding: 24px 28px 22px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(214,180,95,0.26);
+    border-left: 4px solid var(--accent-gold);
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(214,180,95,0.10), rgba(127,183,255,0.055));
+    box-shadow: 0 20px 58px rgba(0,0,0,0.24);
+  }
+  .hero-title-card h1 { margin-bottom: 10px; }
+  .hero-title-label {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 12px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(226,232,240,0.12);
+    color: var(--accent-gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .hero-title-caption {
+    color: var(--text-secondary);
+    font-size: 13px;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-sub { color: var(--text-secondary); max-width: 780px; }
+  .hero-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+  }
+  .hero-pills span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.055);
+    border: 1px solid rgba(226,232,240,0.12);
+    color: var(--silver);
+    font-size: 12px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    backdrop-filter: blur(8px);
+  }
+  .hero-meta {
+    border-top-color: rgba(226,232,240,0.12);
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  .hero-meta-item {
+    min-width: 180px;
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(226,232,240,0.08);
+    border-radius: 12px;
+    padding: 14px 16px;
+  }
+  .hero-meta-value { color: var(--silver-bright); }
+
+  .toc {
+    grid-column: 1;
+    grid-row: 2 / span 30;
+    position: sticky;
+    top: 76px;
+    max-height: calc(100vh - 96px);
+    overflow-y: auto;
+    padding: 18px 16px;
+    margin-bottom: 0;
+    background: rgba(18,24,33,0.74);
+    border: 1px solid rgba(226,232,240,0.12);
+    border-radius: 16px;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.24);
+    backdrop-filter: blur(14px);
+  }
+  .toc-title {
+    color: var(--accent-gold);
+    font-size: 11px;
+    margin-bottom: 12px;
+  }
+  .toc-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .toc-link {
+    min-height: 34px;
+    padding: 7px 9px;
+    border-radius: 10px;
+    color: var(--text-secondary);
+    line-height: 1.35;
+    border: 1px solid transparent;
+  }
+  .toc-link:hover {
+    color: var(--silver-bright);
+    background: rgba(255,255,255,0.055);
+    border-color: rgba(226,232,240,0.10);
+    text-decoration: none;
+  }
+  .toc-link-num {
+    min-width: 24px;
+    color: rgba(214,180,95,0.9);
+  }
+  .toc-emoji { width: 18px; text-align: center; opacity: 0.92; }
+
+  .section {
+    grid-column: 2;
+    margin-bottom: 58px;
+    scroll-margin-top: 76px;
+  }
+  .section-header {
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(226,232,240,0.12);
+  }
+  .section-num {
+    background: rgba(214,180,95,0.10);
+    border: 1px solid rgba(214,180,95,0.24);
+    color: var(--accent-gold);
+    padding: 4px 8px;
+    border-radius: 8px;
+  }
+  .section-icon {
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(226,232,240,0.10);
+    border-radius: 10px;
+    font-size: 16px;
+  }
+  .section-title { color: var(--silver-bright); font-size: 21px; }
+
+  .callout,
+  .callout.warn {
+    background: rgba(127,183,255,0.08);
+    border: 1px solid rgba(127,183,255,0.18);
+    color: var(--text-secondary);
+    border-radius: 14px;
+  }
+  .callout.warn {
+    background: rgba(214,180,95,0.09);
+    border-color: rgba(214,180,95,0.18);
+  }
+
+  .concept-card,
+  .summary-card,
+  .competitor-card,
+  .insight-box,
+  .qa-item,
+  .strategy-card,
+  .webinar-card,
+  .channel-card,
+  .action-card,
+  .pos-card,
+  .final-box {
+    background: linear-gradient(180deg, rgba(255,255,255,0.048), rgba(255,255,255,0.025));
+    border: 1px solid rgba(226,232,240,0.11);
+    box-shadow: 0 12px 34px rgba(0,0,0,0.18);
+  }
+  .concept-card:hover,
+  .summary-card:hover,
+  .competitor-card:hover,
+  .strategy-card:hover,
+  .webinar-card:hover,
+  .channel-card:hover {
+    background: rgba(255,255,255,0.065);
+    border-color: rgba(226,232,240,0.22);
+    transform: translateY(-1px);
+  }
+
+  .table-wrap {
+    border-color: rgba(226,232,240,0.13);
+    border-radius: 14px;
+    background: rgba(255,255,255,0.025);
+    box-shadow: 0 14px 42px rgba(0,0,0,0.20);
+  }
+  thead { background: rgba(255,255,255,0.055); }
+  th { color: #eef2f7; }
+  td { color: var(--text-primary); border-bottom-color: rgba(226,232,240,0.09); }
+  tr:hover td { background: rgba(127,183,255,0.035); }
+  .copy-table { border-color: rgba(226,232,240,0.13); border-radius: 14px; }
+
+  .tag { border-radius: 999px; font-weight: 600; }
+  .comp-key { color: #c3cad5; }
+  .comp-val { color: #eef2f7; }
+  .comp-link {
+    color: #9dccff;
+    background: rgba(127,183,255,0.08);
+    border: 1px solid rgba(127,183,255,0.16);
+    border-radius: 999px;
+    padding: 5px 10px;
+  }
+  .comp-link:hover { text-decoration: none; background: rgba(127,183,255,0.14); }
+
+  .funnel-step {
+    background: rgba(255,255,255,0.045);
+    border-color: rgba(226,232,240,0.12);
+  }
+  .curriculum-row {
+    background: rgba(255,255,255,0.045);
+    border-color: rgba(226,232,240,0.11);
+  }
+
+  .footer {
+    background: rgba(13,17,23,0.76);
+    border-top: 1px solid rgba(226,232,240,0.10);
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 980px) {
+    .container {
+      display: block;
+      max-width: 100%;
+      padding: 0 20px 64px;
+    }
+    .toc {
+      position: static;
+      max-height: none;
+      margin-bottom: 34px;
+    }
+    .toc-grid { display: grid; grid-template-columns: 1fr 1fr; }
+    .section { margin-bottom: 52px; }
+  }
+
+  @media (max-width: 640px) {
+    .toc-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 26px; }
+    .hero-meta-item { min-width: 100%; }
+  }
+
+
+  /* Executive summary cards refinement */
+  .executive-summary-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 32px;
+  }
+  .executive-summary-card {
+    text-align: left;
+    padding: 22px 20px;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    position: relative;
+    overflow: hidden;
+  }
+  .executive-summary-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, rgba(214,180,95,0.95), rgba(127,183,255,0.45));
+  }
+  .summary-kicker {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--accent-gold);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+  .summary-title {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--silver-bright);
+    line-height: 1.5;
+    margin-bottom: 10px;
+  }
+  .summary-text {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 12.5px;
+    line-height: 1.75;
+    color: var(--text-secondary);
+  }
+  .summary-num {
+    font-family: 'Noto Sans KR', sans-serif;
+  }
+  @media (max-width: 1100px) {
+    .executive-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .executive-summary-grid { grid-template-columns: 1fr; }
+  }
+
+
+  /* Clean 핵심 요약 리디자인 */
+  .clean-summary-panel {
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(226,232,240,0.12);
+    border-radius: 18px;
+    padding: 26px;
+    margin-bottom: 28px;
+    box-shadow: 0 18px 46px rgba(0,0,0,0.22);
+  }
+  .summary-panel-head {
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(226,232,240,0.10);
+    margin-bottom: 18px;
+  }
+  .summary-eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--accent-gold);
+    margin-bottom: 8px;
+    font-family: 'Noto Sans KR', sans-serif;
+  }
+  .summary-panel-head h3 {
+    font-size: 18px;
+    line-height: 1.45;
+    color: var(--silver-bright);
+    margin-bottom: 8px;
+    font-family: 'Noto Sans KR', sans-serif;
+    font-weight: 700;
+  }
+  .summary-panel-head p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    max-width: 900px;
+  }
+  .summary-list-clean {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .summary-row-clean {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 14px;
+    align-items: start;
+    padding: 15px 16px;
+    border: 1px solid rgba(226,232,240,0.09);
+    border-radius: 14px;
+    background: rgba(255,255,255,0.028);
+  }
+  .summary-row-icon {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: rgba(214,180,95,0.09);
+    border: 1px solid rgba(214,180,95,0.16);
+    font-size: 18px;
+  }
+  .summary-row-title {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--silver-bright);
+    margin-bottom: 4px;
+    line-height: 1.55;
+  }
+  .summary-row-text {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+  }
+  .summary-bottom-note {
+    margin-top: 16px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: rgba(127,183,255,0.07);
+    border: 1px solid rgba(127,183,255,0.16);
+    color: var(--text-secondary);
+    font-size: 12.5px;
+    line-height: 1.75;
+  }
+  .summary-bottom-note span {
+    display: inline-flex;
+    margin-right: 8px;
+    color: var(--accent-blue);
+    font-weight: 700;
+  }
+  .summary-bottom-note strong {
+    color: var(--silver-bright);
+    font-weight: 600;
+  }
+
+  /* DB 팔로업 흐름도 */
+  .db-flow-panel {
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(226,232,240,0.12);
+    border-radius: 16px;
+    padding: 20px;
+    margin: 22px 0 24px;
+  }
+  .db-flow-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--silver-bright);
+    margin-bottom: 14px;
+  }
+  .db-flow-grid {
+    display: grid;
+    grid-template-columns: 1fr 28px 1fr 1fr 28px 1fr;
+    gap: 10px;
+    align-items: stretch;
+  }
+  .db-flow-card {
+    border: 1px solid rgba(226,232,240,0.10);
+    border-radius: 12px;
+    padding: 14px;
+    background: rgba(255,255,255,0.025);
+  }
+  .db-flow-step {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent-gold);
+    margin-bottom: 6px;
+  }
+  .db-flow-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--silver-bright);
+    margin-bottom: 6px;
+  }
+  .db-flow-desc {
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+  }
+  .db-flow-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-gold);
+    font-weight: 700;
+    opacity: 0.7;
+  }
+  @media (max-width: 1100px) {
+    .db-flow-grid { grid-template-columns: 1fr; }
+    .db-flow-arrow { display: none; }
+  }
+  @media (max-width: 640px) {
+    .clean-summary-panel { padding: 18px; }
+    .summary-row-clean { grid-template-columns: 34px 1fr; padding: 13px; }
+    .summary-row-icon { width: 34px; height: 34px; font-size: 16px; }
+  }
+
+
+  /* Hero decorative circle removed */
+  .hero::after { display: none !important; content: none !important; }
+</style>
+</head>
+<body>
+<nav class="nav">
+<span class="nav-logo">금융 섹터 모집 전략 분석</span>
+<span class="nav-meta">2026.05.13</span>
+</nav>
+<div class="container">
+<!-- HERO -->
+<div class="hero">
+<div class="hero-badge">단기심화 재직자 과정 · 금융 섹터 모집 전략 분석</div>
+<h1>단기심화 재직자 금융 과정<br/>개설 가능성 분석 및 모집 전략안</h1>
+<p class="hero-sub">금융 데이터·주식지표·AI 리서치 자동화 방향을 기준으로,<br/>금융 섹터 재직자 교육 시장의 경쟁 현황과 모집 관점에서 참고 가능한 포인트를 정리한 사전 분석 자료.</p><div class="hero-pills"><span>📈 금융 데이터</span><span>🤖 AI 리서치 자동화</span><span>🎯 모집 전략</span><span>🧾 산출물 중심</span></div>
+<div class="hero-meta">
+<div class="hero-meta-item">
+<span class="hero-meta-label">작성일</span>
+<span class="hero-meta-value">2026.05.13.</span>
+</div>
+<div class="hero-meta-item">
+<span class="hero-meta-label">작성자</span>
+<span class="hero-meta-value">캠퍼스 사업팀 오수민 매니저</span>
+</div>
+<div class="hero-meta-item">
+<span class="hero-meta-label">분석 대상 기관</span>
+<span class="hero-meta-value">8개 경쟁사</span>
+</div>
+</div>
+</div>
+<!-- TOC -->
+<div class="toc">
+<div class="toc-title">📚 INDEX</div>
+<div class="toc-grid"><a class="toc-link" href="#s1"><span class="toc-link-num">01</span><span class="toc-emoji">📌</span>분석 배경</a><a class="toc-link" href="#s2"><span class="toc-link-num">02</span><span class="toc-emoji">🎯</span>금융 과정 방향</a><a class="toc-link" href="#s3"><span class="toc-link-num">03</span><span class="toc-emoji">📊</span>핵심 요약</a><a class="toc-link" href="#s4"><span class="toc-link-num">04</span><span class="toc-emoji">🏦</span>시장 현황</a><a class="toc-link" href="#s5"><span class="toc-link-num">05</span><span class="toc-emoji">🔎</span>경쟁사 과정 분석</a><a class="toc-link" href="#s6"><span class="toc-link-num">06</span><span class="toc-emoji">🎁</span>모집 메시지·혜택 분석</a><a class="toc-link" href="#s7"><span class="toc-link-num">07</span><span class="toc-emoji">🧭</span>자사 기준 비교 분석</a><a class="toc-link" href="#s8"><span class="toc-link-num">08</span><span class="toc-emoji">🧲</span>모집 퍼널·웨비나 분석</a><a class="toc-link" href="#s9"><span class="toc-link-num">09</span><span class="toc-emoji">💡</span>차별화 포인트</a><a class="toc-link" href="#s10"><span class="toc-link-num">10</span><span class="toc-emoji">🎯</span>모집 관점 제안</a><a class="toc-link" href="#s11"><span class="toc-link-num">11</span><span class="toc-emoji">🖥️</span>랜딩페이지 메시지</a><a class="toc-link" href="#s12"><span class="toc-link-num">12</span><span class="toc-emoji">🎤</span>웨비나 활용 전략</a><a class="toc-link" href="#s13"><span class="toc-link-num">13</span><span class="toc-emoji">📞</span>DB 팔로업 운영 전략</a><a class="toc-link" href="#s14"><span class="toc-link-num">14</span><span class="toc-emoji">🚧</span>리스크 및 보완 방향</a><a class="toc-link" href="#s15"><span class="toc-link-num">15</span><span class="toc-emoji">✅</span>종합 제안 방향</a></div>
+</div>
+<!-- S1 -->
+<section class="section" id="s1">
+<div class="section-header">
+<span class="section-num">01</span><span class="section-icon">📌</span>
+<h2 class="section-title">분석 배경</h2>
+</div>
+<div class="callout">재직자 단기심화 과정 후보 분야 논의 과정에서 금융 데이터·주식지표·AI 리서치 자동화 방향이 언급됨에 따라, 해당 섹터의 경쟁 현황과 모집 관점에서 참고할 수 있는 포인트 정리. 경쟁사 데이터는 공식 페이지 기준 확인, 확인이 어려운 정보는 별도 표기.</div>
+<p style="font-size:13px; color: var(--text-secondary); line-height: 1.8;">
+      2026년 KDT 제도 개편으로 <strong>재직자 단기과정(140시간 미만)의 법적 근거 신설</strong> 및
+      AI Campus 외 일반 KDT 자기부담금 부과 시작.
+      이에 따라 단기심화 재직자 과정의 제도적 기반 일부 확인.
+      금융 특화 과정은 이미 다수 운영 중이므로,
+      <strong>포지셔닝·수요 반응·모집 메시지 리스크를 함께 고려한 접근 필요</strong>.
+    </p>
+</section>
+<!-- S2 -->
+<section class="section" id="s2">
+<div class="section-header">
+<span class="section-num">02</span><span class="section-icon">🎯</span>
+<h2 class="section-title">금융 과정 방향 요약</h2>
+</div>
+<div class="concept-grid">
+<div class="concept-card">
+<div class="concept-label">과정명 후보</div>
+<div class="concept-value highlight">직장인을 위한 금융 데이터 인사이트 &amp; AI 리서치 자동화 과정</div>
+</div>
+<div class="concept-card">
+<div class="concept-label">슬로건 후보</div>
+<div class="concept-value highlight">금융 시장, 문제는 데이터야!</div>
+</div>
+<div class="concept-card">
+<div class="concept-label">포지션</div>
+<div class="concept-value">투자 교육이 아닌 <strong>금융 데이터 분석 및 시장 지표 해석 역량 강화</strong> 과정</div>
+</div>
+<div class="concept-card">
+<div class="concept-label">핵심 타깃</div>
+<div class="concept-value">주식·금융시장에 관심 있는 일반 재직자 / 금융권·핀테크 재직자 / 기획·전략·영업·마케팅 직군</div>
+</div>
+<div class="concept-card">
+<div class="concept-label">차별화 포인트</div>
+<div class="concept-value">금융데이터 + 주식지표 + 공시분석 + AI 리서치 자동화 + <strong>산출물 중심</strong></div>
+</div>
+<div class="concept-card">
+<div class="concept-label">예상 산출물</div>
+<div class="concept-value highlight">금융시장 대시보드 / 관심 종목 분석 리포트 / AI 리서치 자동화 워크플로우</div>
+</div>
+</div>
+</section>
+<!-- S3 -->
+<section class="section" id="s3"><div class="section-header">
+<span class="section-num">03</span><span class="section-icon">📊</span>
+<h2 class="section-title">핵심 요약</h2>
+</div>
+<div class="summary-panel clean-summary-panel">
+<div class="summary-panel-head">
+<div class="summary-eyebrow">SUMMARY POINT</div>
+<h3>모집 관점 사전 요약</h3>
+<p>금융 섹터 재직자 과정은 경쟁사 상당수가 취업연계·개발자 양성·금융 IT 중심으로 포지셔닝된 구조. 일반 재직자의 주식·금융시장 관심을 데이터 해석력과 AI 리서치 산출물로 연결하는 방향이 주요 차별화 포인트.</p>
+</div>
+<div class="summary-list-clean">
+<div class="summary-row-clean">
+<span class="summary-row-icon">🏦</span>
+<div class="summary-row-body">
+<div class="summary-row-title">경쟁 구도: 취업연계·개발자 중심 과정 비중이 높은 편</div>
+<div class="summary-row-text">우리FISA·신한DS·SeSAC 등은 금융권 취업연계 및 개발자 양성 성격이 강하고, 팀스파르타·이스트소프트는 금융데이터/퀀트·AI 개발 역량 중심으로 확인.</div>
+</div>
+</div>
+<div class="summary-row-clean">
+<span class="summary-row-icon">📈</span>
+<div class="summary-row-body">
+<div class="summary-row-title">모집 소구: 주식 관심을 ‘금융 데이터 해석력’으로 전환</div>
+<div class="summary-row-text">해당 과정은 투자 교육이 아니라 시장지표·공시·뉴스 데이터를 읽는 역량 강화 과정으로 포지셔닝 필요. “금융 시장, 문제는 데이터야!” 슬로건은 모집 카피로 활용 가능.</div>
+</div>
+</div>
+<div class="summary-row-clean">
+<span class="summary-row-icon">🧾</span>
+<div class="summary-row-body">
+<div class="summary-row-title">차별화 축: 금융시장 대시보드·분석 리포트·AI 워크플로우</div>
+<div class="summary-row-text">수강 후 무엇을 만들 수 있는지 보여주는 산출물 중심 구성은 모집 메시지로 활용 가치 높음. 실제 산출물 범위와 난이도는 커리큘럼 설계 단계에서 세부 조정 필요.</div>
+</div>
+</div>
+<div class="summary-row-clean">
+<span class="summary-row-icon">📞</span>
+<div class="summary-row-body">
+<div class="summary-row-title">모집 운영 포인트: 웨비나 유입과 신청 DB 팔로업 연계</div>
+<div class="summary-row-text">모집 진행 시 간편신청·서류제출·웨비나 신청 DB 분리 관리, 유선 팔로업 및 상태값 기반 리마인드 운영 병행 방향.</div>
+</div>
+</div>
+</div>
+<div class="summary-bottom-note">
+<span>핵심 방향</span>
+<strong>금융 과정 자체의 차별화와 함께, ‘재직자 관심사 → 안전한 데이터 교육 메시지 → 웨비나/DB 전환 관리’로 이어지는 모집 구조 설계 중요.</strong>
+</div>
+</div>
+</section>
+<!-- S4 -->
+<section class="section" id="s4">
+<div class="section-header">
+<span class="section-num">04</span><span class="section-icon">🏦</span>
+<h2 class="section-title">금융 섹터 재직자 과정 시장 현황</h2>
+</div>
+<div class="callout">
+      아래 시장 현황은 공식 페이지 검색 결과 기준 정리. 운영 상태는 2026년 5월 기준이며 이후 변동 가능.
+    </div>
+<div class="insight-grid">
+<div class="insight-box blue">
+<div class="insight-title">제도 환경 변화 (2026년 기준)</div>
+<div class="insight-body">
+<ul>
+<li>재직자 단기과정(140시간 미만) 법적 근거 신설 → 해당 과정 유형의 제도적 근거로 참고</li>
+<li>AI Campus 외 일반 KDT 자기부담금 부과 여부는 과정 유형별 확인 대상</li>
+<li>45세 미만 대기업 종사자도 단기과정 참여 가능 → 타깃 확장 포인트</li>
+<li>비대면 실시간 훈련 허용 → 퇴근 후 온라인 운영 가능</li>
+</ul>
+</div>
+</div>
+<div class="insight-box green">
+<div class="insight-title">금융 교육 시장 세부 분야</div>
+<div class="insight-body">
+<ul>
+<li>금융권 취업연계 과정 (신한DS, 우리FISA): 경쟁 강도 높음</li>
+<li>퀀트/금융 AI 개발 과정 (이스트소프트 AI 퀀트): 취업 중심</li>
+<li>핀테크 AI 과정 (SeSAC, 서울대 KDT): 청년 취업 중심</li>
+<li>재직자 금융 AI 과정 (팀스파르타): 개발자 중심</li>
+<li><strong>비개발 재직자 대상 금융 데이터 해석 과정: 차별화 포인트 존재</strong></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- S5 -->
+<section class="section" id="s5">
+<div class="section-header">
+<span class="section-num">05</span><span class="section-icon">🔎</span>
+<h2 class="section-title">주요 경쟁사 과정 분석</h2>
+</div>
+<div class="callout warn">
+      ※ 아래 내용은 공식 페이지 기준 정리. "상세 정보 제한" 표기 항목은 공식 페이지 내 상세 정보 제한.
+    </div>
+<div class="competitor-cards">
+<div class="competitor-card">
+<div class="comp-header">
+<div>
+<div class="comp-name">팀스파르타 (고용24 등록 과정)</div>
+<div class="comp-course">재직자_금융데이터를 활용한 AI 개발 심화 교육</div>
+</div>
+<span class="comp-status status-ended">4회차 모집마감</span>
+</div>
+<div class="comp-row"><span class="comp-key">유형</span><span class="comp-val"><span class="tag tag-gold">재직자 KDT</span> <span class="tag tag-blue">금융데이터 AI</span></span></div>
+<div class="comp-row"><span class="comp-key">기간/시수</span><span class="comp-val">2025.07.14~2025.09.20 / 50일·총 200시간 / 주야혼합·주중·주말 혼합</span></div>
+<div class="comp-row"><span class="comp-key">모집 현황</span><span class="comp-val">수강확정 41명 / 선발 41명 / 모집 100명 / 만족도 4.1점</span></div>
+<div class="comp-row"><span class="comp-key">타깃</span><span class="comp-val">재직자 대상 금융데이터 기반 AI 개발 역량 강화 수요</span></div>
+<div class="comp-row"><span class="comp-key">혜택</span><span class="comp-val">훈련비 전액 정부지원 안내, K-디지털 트레이닝 과정</span></div>
+<div class="comp-row"><span class="comp-key">시사점</span><span class="comp-val">금융데이터+재직자 조합의 인접 경쟁 사례. AI 개발 심화 중심 포지션으로, 비개발 재직자 접근성 및 산출물 중심 메시지에서 차별화 포인트 확인</span></div>
+<hr class="comp-divider"/>
+<a class="comp-link" href="https://m.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20240000459412&amp;tracseTme=4&amp;cstmConsTme=&amp;crseTracseSe=C0061&amp;trainstCstmrId=500039286716&amp;tracseReqstsCd=&amp;focusId=" target="_blank">과정 페이지 →</a>
+</div>
+<div class="competitor-card">
+<div class="comp-header">
+<div>
+<div class="comp-name">이스트소프트 부트캠프</div>
+<div class="comp-course">AI 퀀트 (실전 중심 AI 금융과정)</div>
+</div>
+<span class="comp-status status-active">모집 안내</span>
+</div>
+<div class="comp-row"><span class="comp-key">유형</span><span class="comp-val"><span class="tag tag-gold">KDT</span> <span class="tag tag-blue">AI 퀀트</span></span></div>
+<div class="comp-row"><span class="comp-key">기간/방식</span><span class="comp-val">2026년 회차 모집 / 온·오프라인 혼합 / 평일 09~18시</span></div>
+<div class="comp-row"><span class="comp-key">핵심 커리</span><span class="comp-val">금융 데이터 수집·전처리, 시계열 분석, 머신러닝·딥러닝, 기술적 분석, 자동매매 전략·백테스트</span></div>
+<div class="comp-row"><span class="comp-key">혜택</span><span class="comp-val">국비지원, 훈련장려금, 이스트소프트 및 계열사 KDT 인턴십 지원 시 서류전형 우대</span></div>
+<div class="comp-row"><span class="comp-key">시사점</span><span class="comp-val">주식·퀀트 관심층에 주요 소구하는 사례. 단, 풀타임 취업·퀀트 개발자 중심으로 보이므로 재직자 단기심화와 포지션 구분 가능</span></div>
+<hr class="comp-divider"/>
+<a class="comp-link" href="https://estjhy.oopy.io/165b5b95-3a6f-44d7-be92-e3a123f38366" target="_blank">과정 페이지 →</a>
+</div>
+<div class="competitor-card">
+<div class="comp-header">
+<div>
+<div class="comp-name">멀티캠퍼스</div>
+<div class="comp-course">금융 데이터 분석 부트캠프</div>
+</div>
+<span class="comp-status status-active">국비지원</span>
+</div>
+<div class="comp-row"><span class="comp-key">유형</span><span class="comp-val"><span class="tag tag-gold">국비지원</span> <span class="tag tag-blue">금융 데이터 분석</span></span></div>
+<div class="comp-row"><span class="comp-key">기간/시수</span><span class="comp-val">총 829시간 / 평일 09~18시 / 실시간 비대면</span></div>
+<div class="comp-row"><span class="comp-key">핵심 커리</span><span class="comp-val">금융 산업 이해, 파이썬, 데이터 수집, 머신러닝·딥러닝, 시계열 분석, 금융 추천시스템, 현업연계 프로젝트</span></div>
+<div class="comp-row"><span class="comp-key">프로젝트</span><span class="comp-val">주가 예측, 금융 뉴스 추천, 부실기업 예측, 신용평가, 포트폴리오 설계, 주가 변동성 분석 등</span></div>
+<div class="comp-row"><span class="comp-key">시사점</span><span class="comp-val">금융 데이터 분석 범위가 넓고 프로젝트가 구체적인 사례. 재직자 단기 과정 대비 교육시간·난이도 부담 측면에서 구분 가능</span></div>
+<hr class="comp-divider"/>
+<a class="comp-link" href="https://multiit.co.kr/pages/YpcdPY250808" target="_blank">과정 페이지 →</a>
+</div>
+<div class="competitor-card">
+<div class="comp-header">
+<div>
+<div class="comp-name">모두의연구소</div>
+<div class="comp-course">금융결제원 연계 데이터 사이언티스트 과정</div>
+</div>
+<span class="comp-status status-active">금융 특화</span>
+</div>
+<div class="comp-row"><span class="comp-key">유형</span><span class="comp-val"><span class="tag tag-gold">KDT</span> <span class="tag tag-blue">금융결제원 MOU</span></span></div>
+<div class="comp-row"><span class="comp-key">기간/방식</span><span class="comp-val">2025.12.15~2026.06.15 / 평일 10~18시 / 실시간 비대면</span></div>
+<div class="comp-row"><span class="comp-key">핵심</span><span class="comp-val">금융결제원 공식 MOU, 금융결제원 데이터 활용 지원, 금융결제원 멘토링 제공</span></div>
+<div class="comp-row"><span class="comp-key">프로젝트</span><span class="comp-val">금융 리포트 기반 AI 검색 시스템, 금융사기 탐지 모델 등 금융 데이터 사이언스 프로젝트</span></div>
+<div class="comp-row"><span class="comp-key">시사점</span><span class="comp-val">기관 연계 신뢰도 측면에서 참고 가능한 사례. 단, 풀타임 데이터 사이언티스트 양성 과정으로 보여 재직자 단기심화와 운영 구조 구분 가능</span></div>
+<hr class="comp-divider"/>
+<a class="comp-link" href="https://camp.modulabs.co.kr/ds" target="_blank">과정 페이지 →</a>
+</div>
+<div class="competitor-card">
+<div class="comp-header">
+<div>
+<div class="comp-name">우리FISA / 우리금융그룹</div>
+<div class="comp-course">AI 엔지니어링·클라우드 등 금융 IT 과정</div>
+</div>
+<span class="comp-status status-ended">기수 운영</span>
+</div>
+<div class="comp-row"><span class="comp-key">유형</span><span class="comp-val"><span class="tag tag-gold">기업연계 KDT</span> <span class="tag tag-blue">금융 IT</span></span></div>
+<div class="comp-row"><span class="comp-key">타깃</span><span class="comp-val">미취업자·졸업예정자 중심</span></div>
+<div class="comp-row"><span class="comp-key">강점</span><span class="comp-val">우리금융그룹 연계, 채용 우대 기대, 금융권 IT 실무 이미지</span></div>
+<div class="comp-row"><span class="comp-key">시사점</span><span class="comp-val">금융권 브랜드 신뢰를 강하게 활용하는 사례. 재직자 역량강화 과정과는 직접 포지션 구분 가능</span></div>
+<hr class="comp-divider"/>
+<a class="comp-link" href="https://www.woorifisa.com/" target="_blank">공식 페이지 →</a>
+</div>
+<div class="competitor-card">
+<div class="comp-header">
+<div>
+<div class="comp-name">신한DS 금융SW 아카데미</div>
+<div class="comp-course">신한금융SW 풀스택 개발자 양성과정 7기</div>
+</div>
+<span class="comp-status status-active">모집 공지</span>
+</div>
+<div class="comp-row"><span class="comp-key">유형</span><span class="comp-val"><span class="tag tag-gold">기업연계 KDT</span> <span class="tag tag-blue">금융 SW</span></span></div>
+<div class="comp-row"><span class="comp-key">기간</span><span class="comp-val">2026.05.14~2026.11.18 / 오프라인</span></div>
+<div class="comp-row"><span class="comp-key">핵심 커리</span><span class="comp-val">Java, SQL, 웹·백엔드, 금융공학, RAG, API 통합, Kubernetes DevOps 등</span></div>
+<div class="comp-row"><span class="comp-key">혜택</span><span class="comp-val">신한DS 대졸공채 서류 면제, 현업 전문가 특강 및 프로젝트 멘토링, 취업 컨설팅 등</span></div>
+<div class="comp-row"><span class="comp-key">시사점</span><span class="comp-val">금융 SW 개발자 양성 및 채용연계형 소구. 해당 과정은 비개발 재직자·시장 데이터 해석 중심으로 구분 가능</span></div>
+<hr class="comp-divider"/>
+<a class="comp-link" href="https://shinhanacademy.com/bootcamp" target="_blank">과정 페이지 →</a>
+</div>
+<div class="competitor-card">
+<div class="comp-header">
+<div>
+<div class="comp-name">SeSAC 청년취업사관학교</div>
+<div class="comp-course">AI 핀테크 데이터 분석가 과정</div>
+</div>
+<span class="comp-status status-ended">모집 종료</span>
+</div>
+<div class="comp-row"><span class="comp-key">유형</span><span class="comp-val"><span class="tag tag-gold">KDT</span> <span class="tag tag-blue">핀테크 데이터</span></span></div>
+<div class="comp-row"><span class="comp-key">타깃</span><span class="comp-val">청년 취업 준비생 중심</span></div>
+<div class="comp-row"><span class="comp-key">특징</span><span class="comp-val">핀테크 AI 및 데이터 분석가 취업 연계 성격</span></div>
+<div class="comp-row"><span class="comp-key">시사점</span><span class="comp-val">핀테크·청년취업 포지션. 재직자 단기심화 과정과 주요 비교 대상보다는 금융 데이터 직무 수요 참고 사례</span></div>
+<hr class="comp-divider"/>
+<a class="comp-link" href="https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1169" target="_blank">과정 페이지 →</a>
+</div>
+<div class="competitor-card">
+<div class="comp-header">
+<div>
+<div class="comp-name">그레이트프로 아카데미</div>
+<div class="comp-course">금융 IT 실전 부트캠프</div>
+</div>
+<span class="comp-status status-confirm">금융 IT 특화</span>
+</div>
+<div class="comp-row"><span class="comp-key">유형</span><span class="comp-val"><span class="tag tag-gray">금융 IT 플랫폼 연계</span></span></div>
+<div class="comp-row"><span class="comp-key">특징</span><span class="comp-val">금융 IT 현장이 요구하는 실무형 인재 양성, 금융권 프로젝트 투입 역량 소구</span></div>
+<div class="comp-row"><span class="comp-key">시사점</span><span class="comp-val">금융 도메인 이해력과 실무 투입 역량을 강조하는 사례. 데이터 분석 과정과 직접 동일하지는 않으나 금융 IT 신뢰 메시지 참고 포인트 존재</span></div>
+<hr class="comp-divider"/>
+<a class="comp-link" href="https://www.greatpro.co.kr/great-academy" target="_blank">관련 페이지 →</a>
+</div>
+</div>
+</section>
+<!-- S6 -->
+<section class="section" id="s6">
+<div class="section-header">
+<span class="section-num">06</span><span class="section-icon">🎁</span>
+<h2 class="section-title">경쟁사 모집 메시지 및 혜택 구조 분석</h2>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>기관명</th>
+<th>핵심 모집 메시지</th>
+<th>주로 강조하는 혜택</th>
+<th>타깃 심리</th>
+<th>과정 적용 포인트</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>팀스파르타</strong></td>
+<td>재직자 금융데이터 AI 개발 심화</td>
+<td>재직자 KDT, 금융데이터, AI 개발 역량</td>
+<td>재직자의 기술 고도화·이직/성장 기대</td>
+<td>재직자 KDT 메시지 참고. 단, 개발자 중심 포지션과 구분 필요</td>
+</tr>
+<tr>
+<td><strong>이스트소프트</strong></td>
+<td>AI 퀀트·시장 예측·포트폴리오</td>
+<td>국비지원, 훈련장려금, 인턴십 서류 우대, 포트폴리오</td>
+<td>주식·퀀트 관심, 금융권 취업 포트폴리오 필요</td>
+<td>주식 관심 소구 방식 참고. 재직자 역량강화 문구로 재해석 필요</td>
+</tr>
+<tr>
+<td><strong>멀티캠퍼스</strong></td>
+<td>금융 데이터 분석 부트캠프</td>
+<td>국비지원, 금융 프로젝트, 멘토링, 포트폴리오 고도화</td>
+<td>금융 데이터 분석 역량 확보, 프로젝트 경험 확보</td>
+<td>프로젝트 구체성 참고. 해당 과정은 단기·재직자 친화 운영으로 차별화 필요</td>
+</tr>
+<tr>
+<td><strong>모두의연구소</strong></td>
+<td>금융결제원 연계 데이터 사이언티스트</td>
+<td>금융결제원 MOU, 데이터 활용, 멘토링, 기업 프로젝트</td>
+<td>공신력 있는 금융 데이터 경험, 취업 경쟁력 강화</td>
+<td>기관 연계 신뢰 메시지 참고. 풀타임 DS 과정과 운영 구조 구분 필요</td>
+</tr>
+<tr>
+<td><strong>신한DS/우리FISA</strong></td>
+<td>금융 SW·금융 IT 개발자 양성</td>
+<td>금융그룹 브랜드, 채용 우대, 프로젝트 멘토링</td>
+<td>금융권 취업·채용연계 기대</td>
+<td>금융기관 브랜드 신뢰 참고. 채용연계 중심 포지션과 구분 필요</td>
+</tr>
+<tr>
+<td><strong>SeSAC/그레이트프로</strong></td>
+<td>핀테크 데이터·금융 IT 실전</td>
+<td>핀테크/금융 IT 특화, 실무 프로젝트, 현장 투입 메시지</td>
+<td>금융 IT 커리어 진입 및 실무 적응</td>
+<td>금융 도메인 특화 메시지 참고. 해당 과정은 시장 데이터 해석·AI 리서치 산출물 중심 차별화</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="font-size:13px; color:var(--text-secondary); margin-top: 16px; line-height: 1.8;">
+<strong>혜택 구조 참고사항:</strong> 경쟁사 다수는 훈련수당·채용연계·포트폴리오 중심 모집 구조를 활용하는 것으로 확인됨.
+      해당 과정은 재직자 대상이므로 "채용연계"보다는
+      <strong>국비지원 조건 안내 + 업무 지장 최소화 운영 + 구체적 산출물</strong>을 함께 제시하는 방향을 참고할 수 있을 것으로 확인됨.
+    </p>
+</section>
+<!-- S7 -->
+<section class="section" id="s7">
+<div class="section-header">
+<span class="section-num">07</span><span class="section-icon">🧭</span>
+<h2 class="section-title">자사 기준 비교 분석</h2>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>경쟁사</th>
+<th>포지션</th>
+<th>겹치는 점</th>
+<th>차별화 지점</th>
+<th>주의 관점</th>
+<th>주의</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>팀스파르타</strong></td>
+<td>재직자 금융 AI 개발 심화</td>
+<td>재직자 KDT, 금융데이터, AI 활용</td>
+<td>비개발자 가능, 주식지표·공시·리서치 산출물 중심</td>
+<td><span class="tag tag-green">참고 가능</span></td>
+<td>금융데이터+AI 키워드 중복 가능성. 개발 심화가 아닌 데이터 해석력 중심으로 구분</td>
+</tr>
+<tr>
+<td><strong>이스트소프트 AI 퀀트</strong></td>
+<td>퀀트·AI 금융과정, 취업 포트폴리오</td>
+<td>주식지표, 금융 데이터, Python/AI 활용</td>
+<td>퀀트 개발보다 직장인 금융 데이터 리터러시와 리서치 자동화 중심</td>
+<td><span class="tag tag-green">참고 가능</span></td>
+<td>투자/퀀트 문구 과열 방지. 수익 보장·종목 추천 오해 방지</td>
+</tr>
+<tr>
+<td><strong>멀티캠퍼스</strong></td>
+<td>금융 데이터 분석 풀타임 부트캠프</td>
+<td>주가 예측, 금융뉴스, 신용평가, 포트폴리오 프로젝트</td>
+<td>단기심화·재직자 병행형 운영, 산출물 3종 명확화</td>
+<td><span class="tag tag-gold">추가 확인</span></td>
+<td>프로젝트 주제가 유사할 수 있어 난이도·운영시간·타깃 차별화</td>
+</tr>
+<tr>
+<td><strong>모두의연구소</strong></td>
+<td>금융결제원 연계 데이터 사이언티스트</td>
+<td>금융 데이터, RAG, 금융 리포트, 기관 연계</td>
+<td>풀타임 DS가 아닌 재직자 금융 데이터 해석·AI 리서치 자동화 과정</td>
+<td><span class="tag tag-gold">추가 확인</span></td>
+<td>금융결제원 연계만 전면화할 경우 선행 사례와 비교 가능</td>
+</tr>
+<tr>
+<td><strong>신한DS/우리FISA/SeSAC/그레이트프로</strong></td>
+<td>금융 SW·핀테크·금융 IT 취업연계</td>
+<td>금융 도메인, 금융 IT, AI/데이터 활용</td>
+<td>채용연계가 아닌 재직자 직무역량·금융시장 해석력 강화</td>
+<td><span class="tag tag-blue">비교 참고</span></td>
+<td>채용우대·취업보장 기대와 혼동 방지</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="qa-list" style="margin-top: 32px;">
+<div class="qa-item">
+<div class="qa-q">Q1. 경쟁사들은 "취업/채용연계"로 소구하는가, "재직자 역량강화"로 소구하는가?</div>
+<div class="qa-a">취업/채용연계 중심 과정과 재직자 기술 고도화 과정이 함께 확인됨. 팀스파르타는 재직자 KDT 성격이나 AI 개발 심화 중심이고, 모두의연구소·멀티캠퍼스는 풀타임 데이터 사이언스/분석 과정 성격이 강함. <strong>→ 해당 과정은 "이미 재직 중인 직장인의 금융 데이터 해석력·AI 리서치 산출물 강화" 방향으로 포지셔닝 참고 가능</strong></div>
+</div>
+<div class="qa-item">
+<div class="qa-q">Q2. 경쟁사들은 주식·투자 관심을 직접 건드리는가?</div>
+<div class="qa-a">이스트소프트 퀀트 과정이 "투자 인사이트" 표현을 사용하나, 취업 맥락. 일반 직장인의 주식 관심을 직접 모집 메시지로 활용하는 과정은 공식 페이지 기준 상세 정보 제한. <strong>→ 해당 관심사를 안전한 데이터 교육 메시지로 전환하는 방향은 차별화 가능</strong></div>
+</div>
+<div class="qa-item">
+<div class="qa-q">Q3. 금융 데이터 분석을 개발자 중심으로 말하는가, 비개발자도 가능한 과정으로 말하는가?</div>
+<div class="qa-a">금융 AI·SW·퀀트 과정 다수가 개발/취업 중심으로 확인됨. 이스트소프트와 멀티캠퍼스는 비전공자 진입 가능성을 일부 제시하나 풀타임 훈련 성격이 강함. <strong>→ 비개발 재직자도 접근 가능한 단기심화 과정 설계 시 차별화 포인트 확보</strong></div>
+</div>
+<div class="qa-item">
+<div class="qa-q">Q4. AI 리서치 자동화나 공시·뉴스 요약을 다루는가?</div>
+<div class="qa-a">이스트소프트·멀티캠퍼스 과정에서 주가 예측, 금융 뉴스, 시계열 분석 등은 확인됨. 다만 "공시·뉴스·시장지표 기반 AI 리서치 자동화 워크플로우"를 재직자용 산출물로 전면화한 구조는 상대적으로 덜 노출. <strong>→ 산출물 중심 차별화 포인트로 활용 가능</strong></div>
+</div>
+<div class="qa-item">
+<div class="qa-q">Q5. 경쟁사들은 최종 산출물을 명확하게 제시하는가?</div>
+<div class="qa-a">이스트소프트·멀티캠퍼스·모두의연구소는 프로젝트/포트폴리오를 제시. 해당 과정은 "금융시장 대시보드", "관심 종목 분석 리포트", "AI 리서치 자동화 워크플로우"처럼 재직자가 이해하기 쉬운 산출물 3종을 전면화하는 방식으로 차별화 가능. <strong>→ 산출물 명확화는 모집 메시지로 활용 가능</strong></div>
+</div>
+<div class="qa-item">
+<div class="qa-q">Q6. 경쟁사들은 웨비나/설명회/사전알림을 활용하는가?</div>
+<div class="qa-a">금융 특화 과정들은 상담·채용연계·과정 신청 중심 전환 구조가 주로 확인됨. 금융 데이터 리터러시를 주제로 한 무료 웨비나/사전알림 구조는 해당 과정의 사전 수요 검증 장치로 활용 가능. <strong>→ 웨비나 + 사전알림 신청 구조는 사전 수요 확인 장치로 참고 가능</strong></div>
+</div>
+<div class="qa-item">
+<div class="qa-q">Q7. 해당 과정이 모집 관점에서 가장 다르게 보일 수 있는 지점은?</div>
+<div class="qa-a"><strong>"금융 시장, 문제는 데이터야!"</strong> — 슬로건은 경쟁사 대비 메시지 차별화를 참고할 수 있는 방향. 주식 관심 + 데이터 해석 + 비개발 가능 + 명확 산출물의 조합은 차별화 포인트로 참고 가능.</div>
+</div>
+</div>
+</section>
+<!-- S8 -->
+<section class="section" id="s8">
+<div class="section-header">
+<span class="section-num">08</span><span class="section-icon">🧲</span>
+<h2 class="section-title">경쟁사 모집 퍼널 분석</h2>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>기관</th>
+<th>유입</th>
+<th>관심 전환</th>
+<th>신청 전환</th>
+<th>선발</th>
+<th>최종 등록</th>
+<th>시사점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>팀스파르타</strong></td>
+<td>HRD-Net, 검색광고, SNS</td>
+<td>상담 신청, 오픈채팅</td>
+<td>간편 신청 후 고용24 연동</td>
+<td>서류 심사</td>
+<td>고용24 수강신청 안내</td>
+<td>고용24 연동 가이드 제공 — 마찰 최소화</td>
+</tr>
+<tr>
+<td><strong>이스트소프트</strong></td>
+<td>검색광고, 링크드인, 포털</td>
+<td>부트캠프 페이지 상세 소개</td>
+<td>지원서 제출</td>
+<td>서류 심사</td>
+<td>합격 통보 후 등록</td>
+<td>스펙 무관 간편 지원 강조로 진입장벽 낮춤</td>
+</tr>
+<tr>
+<td><strong>모두의연구소</strong></td>
+<td>세미나, 커뮤니티, SEO</td>
+<td>세미나 참석 → 과정 안내</td>
+<td>1:1 상담 신청</td>
+<td>상담 후 선발</td>
+<td>등록</td>
+<td><strong>세미나 → 상담 → 등록 퍼널은 신뢰 구축 장치로 참고 가능</strong></td>
+</tr>
+<tr>
+<td><strong>멀티캠퍼스</strong></td>
+<td>HRD-Net, 블로그, 검색</td>
+<td>랜딩페이지, 과정 소개서</td>
+<td>간편 신청, 재직자 KDT 패스 안내</td>
+<td>서류 심사</td>
+<td>고용24 수강신청</td>
+<td>재직자 KDT 패스 안내 콘텐츠로 유입 증가 가능성</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- S9 -->
+<!-- S10 -->
+<section class="section" id="s9">
+<div class="section-header">
+<span class="section-num">09</span><span class="section-icon">💡</span>
+<h2 class="section-title">금융 과정 차별화 포인트</h2>
+</div>
+<div class="position-compare">
+<div class="pos-card avoid">
+<div class="pos-header red-h">직접 경쟁이 예상되는 포지션 (주의할 방향)</div>
+<div class="pos-item">금융권 취업연계·채용우대 과정</div>
+<div class="pos-item">퀀트 개발자 양성 과정</div>
+<div class="pos-item">AI 풀스택 금융 SW 개발 과정</div>
+<div class="pos-item">투자 수익률 강조 과정</div>
+<div class="pos-item">종목 추천·투자 권유 과정</div>
+<div class="pos-item">범용 Python/SQL 데이터 분석 과정</div>
+<div class="pos-item">개발 경력 요구 심화 과정</div>
+</div>
+<div class="pos-card take">
+<div class="pos-header green-h">제안 포지션</div>
+<div class="pos-item">비개발 재직자도 참여 가능한 금융 데이터 해석 과정</div>
+<div class="pos-item">주식 관심을 "데이터 해석력"으로 전환하는 재직자 과정</div>
+<div class="pos-item">KRX·OpenDART·금융결제원 데이터 3종 결합 활용</div>
+<div class="pos-item">AI 리서치 자동화 워크플로우 산출물 명시 과정</div>
+<div class="pos-item">금융시장 대시보드 + 종목 분석 리포트 산출물</div>
+<div class="pos-item">퇴근 후 운영, 업무 지장 없는 단기심화</div>
+</div>
+<div class="pos-card neutral">
+<div class="pos-header gray-h">모집 메시지 방향</div>
+<div class="pos-item">투자 교육 아님 — 금융 데이터를 읽는 힘</div>
+<div class="pos-item">무엇을 배우는가보다 무엇을 만드는가</div>
+<div class="pos-item">직장인의 관심사에서 출발하는 실무 역량</div>
+<div class="pos-item">코딩 경험이 적어도 접근 가능한 입문 설계</div>
+<div class="pos-item">공시·뉴스·시세 데이터를 AI로 요약</div>
+<div class="pos-item">기획/전략/마케팅 직군도 활용 가능</div>
+</div>
+</div>
+</section>
+<!-- S11 -->
+<section class="section" id="s10">
+<div class="section-header">
+<span class="section-num">10</span><span class="section-icon">🎯</span>
+<h2 class="section-title">모집 관점 제안 — 타깃 세그먼트</h2>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>타깃</th>
+<th>핵심 니즈</th>
+<th>반응할 메시지</th>
+<th>주요 유입 채널</th>
+<th>전환 장치</th>
+<th>상담 시 확인 질문</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>주식·금융시장 관심 직장인</strong></td>
+<td>감이 아닌 데이터로 시장 읽기</td>
+<td>"감으로만 보던 시장 흐름에서, 문제는 데이터야!"</td>
+<td>주식 커뮤니티, 직장인 SNS, 블로그 SEO</td>
+<td>웨비나 사전알림, 샘플 대시보드 체험</td>
+<td>현재 어떤 데이터·도구로 주식을 보는지</td>
+</tr>
+<tr>
+<td><strong>금융권·핀테크 재직자</strong></td>
+<td>AI·데이터 역량으로 업무 경쟁력 강화</td>
+<td>"금융 데이터 기반 업무 보고서 자동화"</td>
+<td>링크드인, 금융권 커뮤니티, 사내 공지</td>
+<td>업무 활용 사례 중심 웨비나, 수료 산출물 시연</td>
+<td>현재 업무에서 데이터 분석·리포트 작성 빈도</td>
+</tr>
+<tr>
+<td><strong>기획·전략·영업·마케팅 직군</strong></td>
+<td>시장 데이터 기반 의사결정 역량</td>
+<td>"공시와 뉴스의 AI 요약 및 전략 활용"</td>
+<td>직장인 커뮤니티 (블라인드, 링커리어), 링크드인</td>
+<td>기획 직군 사례 중심 랜딩페이지 섹션</td>
+<td>시장 데이터를 업무에 활용하려 했다가 어려웠던 경험</td>
+</tr>
+<tr>
+<td><strong>비개발 데이터 분석 입문자</strong></td>
+<td>코딩 없이 데이터 분석 시작</td>
+<td>"코딩 경험이 적어도, 예제 기반으로 대시보드 실습 가능"</td>
+<td>HRD-Net, 취업 커뮤니티, 포털 검색</td>
+<td>선수학습 무료 제공 안내, 수강생 후기</td>
+<td>Excel 수준의 데이터 활용 여부, 학습 목표</td>
+</tr>
+<tr>
+<td><strong>Python·SQL 학습 희망 재직자</strong></td>
+<td>실무에 바로 쓸 수 있는 코드 학습</td>
+<td>"금융 데이터를 실제로 다루며 Python을 익힙니다"</td>
+<td>개발 블로그, 포털 SEO, 직무 교육 커뮤니티</td>
+<td>커리큘럼 상세 공개, 실습 예제 미리보기</td>
+<td>현재 코딩 수준, 이전 학습 경험</td>
+</tr>
+<tr>
+<td><strong>AI 리서치 자동화 관심 실무자</strong></td>
+<td>반복 리포트 작업을 AI로 자동화</td>
+<td>"공시·뉴스·시세를 AI로 요약하고 리포트 초안 작성까지 실습"</td>
+<td>링크드인, AI 활용 커뮤니티, 유튜브 SEO</td>
+<td>AI 워크플로우 데모 영상, 웨비나 체험</td>
+<td>현재 리포트 작성에 소요 시간, AI 도구 활용 경험</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- S12 -->
+<section class="section" id="s11">
+<div class="section-header">
+<span class="section-num">11</span><span class="section-icon">🖥️</span>
+<h2 class="section-title">랜딩페이지 메시지 방향</h2>
+</div>
+<div class="callout warn">
+      ※ 아래 카피 후보는 수익 보장·투자 권유·종목 추천으로 보일 수 있는 표현을 배제한 초안. 실제 사용 시 표현 리스크 점검 및 리스크 문구 확인 필요.
+    </div>
+<div class="table-wrap">
+<table class="copy-table">
+<thead>
+<tr>
+<th>위치</th>
+<th>카피 후보</th>
+<th>의도</th>
+<th>주의사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tag tag-gold">메인 카피</span></td>
+<td class="copy-main">금융 시장, 문제는 데이터야!</td>
+<td>주식 관심 직장인의 공감 유발. 투자 권유 아닌 해석력 강화 방향</td>
+<td>수익 보장 연상 표현 배제</td>
+</tr>
+<tr>
+<td><span class="tag tag-blue">서브 카피</span></td>
+<td class="copy-sub">주식·시장지표·공시·뉴스 데이터를 분석하고,<br/>AI로 금융 리서치 리포트까지 자동화하는 재직자 단기심화 과정</td>
+<td>과정 내용 구체화, 비개발자 접근 가능성 안내</td>
+<td>투자 추천 연상 단어 제거</td>
+</tr>
+<tr>
+<td><span class="tag tag-red">문제 제기</span></td>
+<td class="copy-sub">뉴스와 공시에서 무엇을 봐야 할지 막막한 직장인을 위한<br/>데이터 기반 시장 해석력 강화</td>
+<td>직장인의 실제 불편 포착. 학습 동기 자극</td>
+<td>투자 실패 연상 표현 지양</td>
+</tr>
+<tr>
+<td><span class="tag tag-green">차별점</span></td>
+<td class="copy-sub">KRX 시세 · OpenDART 공시 · 금융 뉴스를<br/>수집·분석·시각화 흐름을 실습하는 과정</td>
+<td>데이터 소스 구체화 → 신뢰감</td>
+<td>데이터 활용 가능 범위 사전 확인 대상</td>
+</tr>
+<tr>
+<td><span class="tag tag-purple">산출물</span></td>
+<td class="copy-sub">수료 후 기대 가능한 3가지 산출물:<br/>금융시장 대시보드 · 관심 종목 분석 리포트 · AI 리서치 자동화 워크플로우</td>
+<td>무엇을 만드는가 중심 소구</td>
+<td>수익·성과 보장으로 연결되지 않도록 표현 관리</td>
+</tr>
+<tr>
+<td><span class="tag tag-blue">신청 유도</span></td>
+<td class="copy-sub">퇴근 후 참여 가능 · 코딩 경험이 적어도 참여 가능 · 국비지원 조건 확인<br/>사전알림을 통해 세부 안내를 받아보세요</td>
+<td>진입장벽 완화 + 지원 조건 안내</td>
+<td>국비지원 조건 및 대상 여부 사전 확인</td>
+</tr>
+<tr>
+<td><span class="tag tag-gray">신뢰 문구</span></td>
+<td class="copy-sub">본 과정은 투자 추천·수익 보장 과정 아님.<br/>금융 데이터 해석 역량 강화 중심.</td>
+<td>투자 교육 오해 방지 + 신뢰 구축</td>
+<td>랜딩페이지 하단 또는 FAQ 포함 권장</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- S13 -->
+<section class="section" id="s12">
+<div class="section-header">
+<span class="section-num">12</span><span class="section-icon">🎤</span>
+<h2 class="section-title">웨비나 활용 전략</h2>
+</div>
+<div class="webinar-grid">
+<div class="webinar-card">
+<div class="webinar-num">WEBINAR 01</div>
+<div class="webinar-title">직장인을 위한 금융 데이터 해석 입문</div>
+<div class="webinar-meta">
+<strong style="color:var(--silver)">타깃:</strong> 주식 관심 직장인, 비개발자<br/>
+<strong style="color:var(--silver)">핵심:</strong> "공시·뉴스·시세를 어떻게 읽을까"<br/>
+<strong style="color:var(--silver)">후속:</strong> 과정 소개 → 사전알림 안내
+        </div>
+</div>
+<div class="webinar-card">
+<div class="webinar-num">WEBINAR 02</div>
+<div class="webinar-title">주식지표를 데이터로 읽는 법</div>
+<div class="webinar-meta">
+<strong style="color:var(--silver)">타깃:</strong> 주식 관심 재직자, 기획·전략 직군<br/>
+<strong style="color:var(--silver)">핵심:</strong> "PER·PBR·거래량을 데이터로 보면"<br/>
+<strong style="color:var(--silver)">후속:</strong> 실습 데모 → 과정 상담 안내
+        </div>
+</div>
+<div class="webinar-card">
+<div class="webinar-num">WEBINAR 03</div>
+<div class="webinar-title">금융 뉴스·공시를 AI로 요약하는 법</div>
+<div class="webinar-meta">
+<strong style="color:var(--silver)">타깃:</strong> AI 도구 활용 관심 실무자<br/>
+<strong style="color:var(--silver)">핵심:</strong> OpenDART + LLM 요약 실연<br/>
+<strong style="color:var(--silver)">후속:</strong> 실습 결과물 시연 → 신청 안내
+        </div>
+</div>
+<div class="webinar-card">
+<div class="webinar-num">WEBINAR 04</div>
+<div class="webinar-title">AI로 만드는 나만의 금융 리서치 리포트</div>
+<div class="webinar-meta">
+<strong style="color:var(--silver)">타깃:</strong> 금융권 재직자, 리서치 업무 관심자<br/>
+<strong style="color:var(--silver)">핵심:</strong> 예상 산출물 데모 → "이 정도 결과물을 만들 수 있는지 확인"<br/>
+<strong style="color:var(--silver)">후속:</strong> 산출물 미리보기 → 관심자 신청 안내
+        </div>
+</div>
+<div class="webinar-card">
+<div class="webinar-num">WEBINAR 05</div>
+<div class="webinar-title">감이 아닌 데이터로 보는 시장 흐름</div>
+<div class="webinar-meta">
+<strong style="color:var(--silver)">타깃:</strong> 폭넓은 직장인 타깃<br/>
+<strong style="color:var(--silver)">핵심:</strong> 슬로건 중심, 과정 전반 소개<br/>
+<strong style="color:var(--silver)">후속:</strong> 사전알림 유입 및 관심도 확인 목적
+        </div>
+</div>
+<div class="webinar-card">
+<div class="webinar-num">WEBINAR 06</div>
+<div class="webinar-title">재직자 KDT 패스 활용 가능성 확인하기</div>
+<div class="webinar-meta">
+<strong style="color:var(--silver)">타깃:</strong> 비용 민감 재직자 전반<br/>
+<strong style="color:var(--silver)">핵심:</strong> 국비지원 절차 안내 + 과정 연계<br/>
+<strong style="color:var(--silver)">후속:</strong> 수강 절차 안내 → 신청 전환 유도
+        </div>
+</div>
+</div>
+</section><section class="section" id="s13">
+<div class="section-header">
+<span class="section-num">13</span><span class="section-icon">📞</span>
+<h2 class="section-title">DB 팔로업 운영 전략</h2>
+</div>
+<div class="callout">
+    금융 과정은 관심 유입 후 서류 제출까지의 전환 관리가 중요한 구조. 모집 진행 시 랜딩페이지 간편신청 DB·서류 제출 DB·웨비나 신청 DB 분리 관리, KDT 업무 지침상 신청자 대상 유선 팔로업 기준 적용 가능성을 고려한 DB 상태별 후속 관리 체계 초안.
+  </div>
+<div class="db-flow-panel">
+<div class="db-flow-title">DB 전환 관리 흐름</div>
+<div class="db-flow-grid">
+<div class="db-flow-card">
+<div class="db-flow-step">01</div>
+<div class="db-flow-name">랜딩페이지 간편신청</div>
+<div class="db-flow-desc">기본 정보 수집 후 서류 제출 링크 즉시 노출 또는 자동 발송</div>
+</div>
+<div class="db-flow-arrow">→</div>
+<div class="db-flow-card">
+<div class="db-flow-step">02-A</div>
+<div class="db-flow-name">서류 제출 완료자</div>
+<div class="db-flow-desc">접수 확인 목적 1회 유선 팔로업 및 다음 전형 안내</div>
+</div>
+<div class="db-flow-card">
+<div class="db-flow-step">02-B</div>
+<div class="db-flow-name">서류 미제출자</div>
+<div class="db-flow-desc">서류 제출 전환 유도 전화 및 마감 리마인드 문자 발송</div>
+</div>
+<div class="db-flow-arrow">+</div>
+<div class="db-flow-card">
+<div class="db-flow-step">03</div>
+<div class="db-flow-name">웨비나 신청 DB</div>
+<div class="db-flow-desc">D-1·D-day 안내, 종료 후 과정 소개 및 간편신청 링크 발송</div>
+</div>
+</div>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>DB 구분</th>
+<th>상태 정의</th>
+<th>1차 팔로업</th>
+<th>후속 메시지</th>
+<th>관리 포인트</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>간편신청 + 서류 제출 완료</strong></td>
+<td>랜딩페이지 간편신청 이후 서류 제출까지 완료한 DB</td>
+<td>신청 정보 및 서류 접수 확인 목적 유선 1회</td>
+<td>서류 접수 확인, 다음 전형 안내, 일정 리마인드 문자 발송</td>
+<td>전화완료/부재/재통화요청/전형안내완료 상태값 관리</td>
+</tr>
+<tr>
+<td><strong>간편신청 only</strong></td>
+<td>간편신청은 완료했으나 서류 미제출 상태인 DB</td>
+<td>관심도 확인 및 서류 제출 전환 유도 목적 유선 1회</td>
+<td>서류 제출 링크, 제출 마감일, 제출 필요 사유 안내 문자 발송</td>
+<td>D+1 1차 리마인드, D+3 2차 리마인드, 미응답/보류/포기 구분</td>
+</tr>
+<tr>
+<td><strong>웨비나 신청 DB</strong></td>
+<td>웨비나 랜딩페이지 또는 별도 신청 폼을 통해 유입된 DB</td>
+<td>웨비나 참석 안내 문자 및 알림톡 발송</td>
+<td>D-1 사전 안내, D-day 입장 링크, 종료 후 과정 안내 문자 발송</td>
+<td>참석/미참석/질문 제출/상담 희망 여부 분리 태깅</td>
+</tr>
+<tr>
+<td><strong>웨비나 참석 DB</strong></td>
+<td>웨비나에 실제 참석한 고관심 DB</td>
+<td>웨비나 종료 후 과정 안내 및 간편신청 링크 발송</td>
+<td>자료 요약본, 산출물 예시, 신청 마감 안내 문자 발송</td>
+<td>상담 희망자 우선 유선 연결, 고관심 DB 우선순위 관리</td>
+</tr>
+<tr>
+<td><strong>웨비나 미참석 DB</strong></td>
+<td>신청했으나 참석하지 않은 잠재 관심 DB</td>
+<td>다시보기 또는 요약 콘텐츠 제공 여부 확인</td>
+<td>웨비나 핵심 요약, 과정 소개, 간편신청 링크 재발송</td>
+<td>단순 미참석과 관심 저하를 구분하기 위한 반응 여부 확인</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="insight-grid">
+<div class="insight-box green">
+<div class="insight-title">DB 관심도 상태값 관리 기준</div>
+<div class="insight-body">
+<ul>
+<li><strong>즉시 전환 가능 DB</strong>: 서류 제출 완료자, 웨비나 참석 후 상담 희망자, 과정 참여 의사 명확 DB</li>
+<li><strong>전환 유도 DB</strong>: 간편신청 후 서류 미제출자, 웨비나 신청 후 미참석자, 관심은 있으나 일정·자격·서류 단계에서 보류 중인 DB</li>
+<li><strong>저관심 DB</strong>: 연락 부재 반복, 과정 이해도 낮음, 단순 정보 탐색 목적, 참여 의사 낮은 DB</li>
+</ul>
+</div>
+</div>
+<div class="insight-box blue">
+<div class="insight-title">DB 관리 및 팔로업 운영 방식</div>
+<div class="insight-body">
+<ul>
+<li>KDT 업무 지침 기준, 전체 신청자 대상 최소 1회 유선 팔로업 운영</li>
+<li>서류 제출 완료 DB는 신청 정보 확인, 서류 접수 확인, 다음 전형 및 일정 안내 중심으로 간소화</li>
+<li>간편신청 후 서류 미제출 DB는 서류 제출 링크 재안내 및 제출 전환 유도 목적의 유선 팔로업 진행</li>
+<li>유선 팔로업 관심도 평가는 전형 점수 반영이 아닌 DB 세그먼트 분류 및 관리 목적의 내부 참고값으로 활용</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="funnel-steps">
+<div class="funnel-step">
+<div class="funnel-step-num">01</div>
+<div class="funnel-step-title">유입 DB 확보</div>
+<div class="funnel-step-desc">랜딩페이지 간편신청, 웨비나 신청, HRD-Net 유입 DB 수집</div>
+</div>
+<div class="funnel-step">
+<div class="funnel-step-num">02</div>
+<div class="funnel-step-title">상태 분류</div>
+<div class="funnel-step-desc">즉시 전환 가능 DB / 전환 유도 DB / 저관심 DB로 관심도 분류</div>
+</div>
+<div class="funnel-step">
+<div class="funnel-step-num">03</div>
+<div class="funnel-step-title">유선 팔로업</div>
+<div class="funnel-step-desc">신청자 대상 유선 확인 및 다음 액션 안내</div>
+</div>
+<div class="funnel-step">
+<div class="funnel-step-num">04</div>
+<div class="funnel-step-title">문자 리마인드</div>
+<div class="funnel-step-desc">서류 미제출자, 웨비나 신청자, 참석자별 메시지 분기 발송</div>
+</div>
+<div class="funnel-step">
+<div class="funnel-step-num">05</div>
+<div class="funnel-step-title">전환 관리</div>
+<div class="funnel-step-desc">서류 제출 전환, 웨비나 후속 전환, 최종 등록까지 관심도별 관리</div>
+</div>
+</div>
+</section>
+<!-- S15 -->
+<section class="section" id="s14">
+<div class="section-header">
+<span class="section-num">14</span><span class="section-icon">🚧</span>
+<h2 class="section-title">리스크 및 보완 방향</h2>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>리스크</th>
+<th>설명</th>
+<th>모집 영향</th>
+<th>보완 방향</th>
+</tr>
+</thead>
+<tbody class="risk-row">
+<tr>
+<td><span class="risk-high">투자 교육 오해</span></td>
+<td>주식·금융 키워드 사용 시 투자 권유·수익 보장 과정으로 오인 위험</td>
+<td>모집 유입에는 도움이 될 수 있으나, 법적·신뢰 리스크 확인</td>
+<td>랜딩페이지에 "투자 교육 아님" 명시, 표현 리스크 점검, 안내 문구 내 투자 권유 요소 배제</td>
+</tr>
+<tr>
+<td><span class="risk-mid">모집 메시지 과열</span></td>
+<td>주식 관심을 강하게 활용할 경우 클릭률은 높아질 수 있으나 과정 목적이 투자 교육처럼 보일 가능성</td>
+<td>초기 유입은 증가 가능하나 상담 단계에서 오해 해소 비용 발생</td>
+<td>메인 카피는 데이터 해석력 중심으로 유지, FAQ와 상담 스크립트에 투자 추천 아님 명시</td>
+</tr>
+<tr>
+<td><span class="risk-mid">DB 팔로업 누락</span></td>
+<td>간편신청자·웨비나 신청자·서류 제출자 상태값이 분리되지 않을 경우 전환 관리 누락 가능</td>
+<td>서류 제출 전환율과 최종 등록률 저하 가능</td>
+<td>신청 직후 상태 태깅, 1회 유선 팔로업, 서류 미제출자 리마인드, 웨비나 종료 후 문자 발송 체계화</td>
+</tr>
+<tr>
+<td><span class="risk-mid">금융결제원 데이터 연결성 제한</span></td>
+<td>Datop·오픈API는 결제·뱅킹 중심으로 주식 시세와 직접 연결 어려움</td>
+<td>과정 설계 시 데이터 소스 구성 재정리</td>
+<td>KRX + OpenDART + 금융결제원 3종 조합. 금융결제원 단독 강조 지양</td>
+</tr>
+<tr>
+<td><span class="risk-high">비개발자 난이도 부담</span></td>
+<td>Python 실습 포함 시 비개발 재직자 수료 이탈 위험</td>
+<td>모집은 가능하나 수료율 저하 위험</td>
+<td>선수학습 제공, 코드 템플릿, TA 운영, 수료 기준 현실화</td>
+</tr>
+<tr>
+<td><span class="risk-mid">기존 과정과의 유사성</span></td>
+<td>팀스파르타·이스트소프트·멀티캠퍼스 과정과 일부 주제 겹침</td>
+<td>모집 경쟁에서 차별화 어려움</td>
+<td>산출물 명확화 + 비개발 접근성 + 주식 관심 소구 방향 정리</td>
+</tr>
+<tr>
+<td><span class="risk-mid">금융권 취업연계와 비교</span></td>
+<td>우리FISA·신한DS와 비교 시 채용 혜택 열위</td>
+<td>금융권 취업 희망자에게 매력도 낮을 수 있음</td>
+<td>재직자 역량강화 포지션 명확화. 취업 목적 수강생은 별도 안내</td>
+</tr>
+<tr>
+<td><span class="risk-low">수료 난이도 관리</span></td>
+<td>단기 과정 내 실습 과제 과중 시 수료율 저하</td>
+<td>수료율·만족도 하락 → 다음 기수 모집 영향</td>
+<td>주차별 실습 난이도 점진적 설계, 수료 기준 현실적 설정</td>
+</tr>
+<tr>
+<td><span class="risk-high">금융 관련 법적·윤리적 표현 관리</span></td>
+<td>금융투자업 규제 범위 모호, 투자 조언 오해 시 금융업법 저촉 가능성</td>
+<td>모집 메시지 전체에 영향</td>
+<td>표현 리스크 점검, 강사 가이드 사전 배포, 면책 문구 랜딩페이지 포함</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- S16 -->
+<section class="section" id="s15">
+<div class="section-header">
+<span class="section-num">15</span><span class="section-icon">✅</span>
+<h2 class="section-title">종합 제안 방향</h2>
+</div>
+<!-- Final Positioning -->
+<div class="final-box">
+<div class="final-box-title">▸ 제안 포지션 방향</div>
+<div class="final-list"><div class="final-item"><span class="final-item-num">01</span><span class="final-item-text"><strong>비개발 재직자도 참여 가능한 금융 데이터 해석 과정</strong> — 경쟁사 다수가 개발자·취업연계 중심으로 포지셔닝된 상황에서, 기획·전략·영업 직군과 주식 관심 직장인을 타깃으로 한 재직자 역량강화형 과정 포지션.</span></div><div class="final-item"><span class="final-item-num">02</span><span class="final-item-text"><strong>“금융 시장, 문제는 데이터야!” 슬로건 후보</strong> — 주식 관심을 활용하되 투자 교육으로 보이지 않도록 데이터 해석력·공시 분석·뉴스 요약 중심 메시지 유지.</span></div><div class="final-item"><span class="final-item-num">03</span><span class="final-item-text"><strong>산출물 3종 명확화: 대시보드 + 리포트 + AI 워크플로우</strong> — 수강자가 최종적으로 무엇을 만들 수 있는지 제시하는 산출물 기반 모집 메시지.</span></div><div class="final-item"><span class="final-item-num">04</span><span class="final-item-text"><strong>웨비나 기반 사전 수요 확인</strong> — 금융 데이터 입문형 웨비나를 통한 관심 DB 확보, 웨비나 종료 후 과정 안내 및 간편신청 연결 구조.</span></div><div class="final-item"><span class="final-item-num">05</span><span class="final-item-text"><strong>간편신청 DB 상태별 팔로업 체계</strong> — 간편신청·서류제출·웨비나신청 DB 분리 관리, 유선 팔로업과 서류 미제출자 리마인드 기반 전환 관리.</span></div><div class="final-item"><span class="final-item-num">06</span><span class="final-item-text"><strong>표현 리스크 및 상담 스크립트 정리</strong> — 주식·금융 키워드 활용 시 투자 추천 오해 방지를 위한 랜딩페이지 문구, FAQ, 상담 스크립트 동시 정리.</span></div><div class="final-item"><span class="final-item-num">07</span><span class="final-item-text"><strong>후속 확인 항목</strong> — 후속 논의 시 내부 수요 데이터, 사전알림/웨비나 반응, 강사 및 커리큘럼 구성, 데이터 활용 범위, KDT 제도 요건 추가 확인.</span></div></div>
+</div>
+ 모집 관점 메시지 후보 5개 
+<div style="margin-bottom: 32px;">
+<div class="section-header" style="margin-bottom: 20px;">
+<span class="section-num" style="font-size:10px;">부록 A</span>
+<h3 style="font-size:16px; font-weight:600; color:var(--silver);">모집 관점 추천 메시지 TOP 5</h3>
+</div>
+<div class="strategy-grid">
+<div class="strategy-card">
+<div class="strategy-name">① 슬로건 소구</div>
+<div class="strategy-desc">"금융 시장, 문제는 데이터야!" — 주식 관심 직장인의 공감 유도, 투자 권유 아님</div>
+</div>
+<div class="strategy-card">
+<div class="strategy-name">② 산출물 명시</div>
+<div class="strategy-desc">"단계별 실습을 통해 금융 대시보드와 AI 리서치 리포트 초안 제작"</div>
+</div>
+<div class="strategy-card">
+<div class="strategy-name">③ 비개발 가능 강조</div>
+<div class="strategy-desc">"코딩 경험 없이도 가능한 공시·뉴스 데이터 해석 과정"</div>
+</div>
+<div class="strategy-card">
+<div class="strategy-name">④ 국비지원 + 퇴근 후</div>
+<div class="strategy-desc">"국비지원 조건 확인, 퇴근 후 참여 가능 — 업무 지장을 줄인 금융 데이터 역량 강화"</div>
+</div>
+<div class="strategy-card">
+<div class="strategy-name">⑤ 업무 활용 연결</div>
+<div class="strategy-desc">"공시·뉴스를 AI로 요약하고, 전략 회의 자료 작성에 참고 가능한 초안 제작"</div>
+</div>
+</div>
+</div>
+<div class="callout" style="margin-top: 32px;">
+<strong style="color:var(--silver);">참고 출처 및 데이터 확인 대상</strong><br/>
+      ① <a href="https://opendart.fss.or.kr" target="_blank">금융감독원 OpenDART</a> — 교육용 API 활용 조건 확인 대상<br/>
+      ② <a href="https://data.krx.co.kr" target="_blank">KRX 데이터마켓</a> — 교육 목적 데이터 사용 범위 확인 대상<br/>
+      ③ <a href="https://www.datop.or.kr" target="_blank">금융결제원 Datop</a> — 교육 과정 연계 가능 여부 확인 대상<br/>
+      ④ <a href="https://www.work24.go.kr" target="_blank">고용24 (HRD-Net)</a> — 재직자 단기과정 인가 기준 최신 공지 확인 대상<br/>
+      ⑤ <a href="https://fintech.or.kr" target="_blank">한국핀테크지원센터</a> — 금융 특화 AI 역량강화 교육 협력 가능성 확인 대상
+    </div>
+</section>
+</div>
+<footer class="footer">
+<span>캠퍼스 사업팀 오수민 매니저 · 2026.05.13.</span>
+<span>상세 정보 제한 항목은 공식 페이지 기준 별도 표기 · 모든 경쟁사 정보는 공식 페이지 기준</span>
+</footer>
+</body>
+</html>
